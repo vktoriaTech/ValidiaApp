@@ -316,14 +316,14 @@ export default function UsersManager({ tenantId, extraHeader = null }) {
           />
 
           <div className="flex flex-col gap-1.5">
-            <label htmlFor="user-role" className="text-sm font-medium text-v-night">
+            <label htmlFor="user-role" className="text-sm font-medium text-v-navy">
               Rol
             </label>
             <select
               id="user-role"
               value={form.role}
               onChange={(e) => setForm({ ...form, role: e.target.value })}
-              className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-night focus:outline-none focus:ring-2 focus:ring-v-magenta"
+              className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-navy focus:outline-none focus:ring-2 focus:ring-v-primary"
             >
               {roleOptions.map((role) => (
                 <option key={role.value} value={role.value}>

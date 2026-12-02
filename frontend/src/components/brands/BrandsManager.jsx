@@ -133,7 +133,7 @@ export default function BrandsManager({ tenantId }) {
         <button
           type="button"
           onClick={() => setSelectedBrand(row)}
-          className="font-medium text-v-night hover:text-v-magenta hover:underline"
+          className="font-medium text-v-navy hover:text-v-primary hover:underline"
         >
           {row.name}
         </button>
@@ -201,7 +201,7 @@ export default function BrandsManager({ tenantId }) {
   return (
     <div className="flex flex-col gap-4">
       <div className="flex items-center justify-between">
-        <h3 className="text-sm font-medium text-v-night">Marcas del cliente</h3>
+        <h3 className="text-sm font-medium text-v-navy">Marcas del cliente</h3>
         <Button onClick={openCreateBrand}>Nueva marca</Button>
       </div>
 
@@ -469,12 +469,12 @@ function BrandDetail({ tenantId, brand, onBack }) {
       <button
         type="button"
         onClick={onBack}
-        className="w-fit text-sm font-medium text-v-magenta hover:underline"
+        className="w-fit text-sm font-medium text-v-primary hover:underline"
       >
         ← Volver a marcas
       </button>
 
-      <h3 className="text-lg font-semibold text-v-night">{brand.name}</h3>
+      <h3 className="text-lg font-semibold text-v-navy">{brand.name}</h3>
 
       {error && (
         <p className="rounded-lg bg-red-50 px-3 py-2 text-sm text-red-600">{error}</p>
@@ -486,7 +486,7 @@ function BrandDetail({ tenantId, brand, onBack }) {
         <>
           <Card>
             <div className="mb-3 flex items-center justify-between">
-              <h4 className="text-sm font-semibold text-v-night">Categorías</h4>
+              <h4 className="text-sm font-semibold text-v-navy">Categorías</h4>
               <Button
                 variant="secondary"
                 onClick={openCreateCategory}
@@ -502,14 +502,14 @@ function BrandDetail({ tenantId, brand, onBack }) {
                 {categories.map((c) => (
                   <span
                     key={c.id}
-                    className="inline-flex items-center gap-2 rounded-full bg-v-gray-50 px-3 py-1.5 text-sm text-v-night"
+                    className="inline-flex items-center gap-2 rounded-full bg-v-surface px-3 py-1.5 text-sm text-v-navy"
                   >
                     {c.name}
                     <button
                       type="button"
                       onClick={() => openEditCategory(c)}
                       aria-label={`Editar ${c.name}`}
-                      className="text-gray-400 hover:text-v-night"
+                      className="text-gray-400 hover:text-v-navy"
                     >
                       ✎
                     </button>
@@ -529,7 +529,7 @@ function BrandDetail({ tenantId, brand, onBack }) {
 
           <div className="flex flex-col gap-4">
             <div className="flex items-center justify-between">
-              <h4 className="text-sm font-semibold text-v-night">Productos</h4>
+              <h4 className="text-sm font-semibold text-v-navy">Productos</h4>
               <Button onClick={openCreateProduct}>Nuevo producto</Button>
             </div>
             <Table
@@ -588,7 +588,7 @@ function BrandDetail({ tenantId, brand, onBack }) {
             required
           />
           <div className="flex flex-col gap-1.5">
-            <label htmlFor="product-category" className="text-sm font-medium text-v-night">
+            <label htmlFor="product-category" className="text-sm font-medium text-v-navy">
               Categoría
             </label>
             <select
@@ -597,7 +597,7 @@ function BrandDetail({ tenantId, brand, onBack }) {
               onChange={(e) =>
                 setProductForm({ ...productForm, category_id: e.target.value })
               }
-              className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-night focus:outline-none focus:ring-2 focus:ring-v-magenta"
+              className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-navy focus:outline-none focus:ring-2 focus:ring-v-primary"
             >
               <option value="">Sin categoría</option>
               {categories.map((c) => (

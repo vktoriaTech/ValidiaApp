@@ -17,7 +17,7 @@ function getPageTitle(pathname) {
   const match = Object.keys(PAGE_TITLES).find((path) =>
     pathname.startsWith(path),
   )
-  return match ? PAGE_TITLES[match] : 'Validia'
+  return match ? PAGE_TITLES[match] : 'Veradia'
 }
 
 export default function Shell() {
@@ -30,11 +30,11 @@ export default function Shell() {
   }
 
   return (
-    <div className="flex h-screen overflow-hidden bg-v-gray-50">
+    <div className="flex h-screen overflow-hidden bg-v-surface">
       <Sidebar collapsed={collapsed} onToggle={() => setCollapsed((c) => !c)} />
       <div className="flex flex-1 flex-col overflow-hidden">
         <header className="flex items-center justify-between border-b border-v-border bg-v-white px-8 py-4">
-          <h1 className="text-xl font-semibold text-v-night">
+          <h1 className="text-xl font-semibold text-v-navy">
             {getPageTitle(location.pathname)}
           </h1>
         </header>

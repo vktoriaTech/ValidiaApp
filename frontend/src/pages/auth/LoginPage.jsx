@@ -5,6 +5,7 @@ import { useAuthStore } from '../../store/authStore'
 import Button from '../../components/ui/Button'
 import Input from '../../components/ui/Input'
 import Card from '../../components/ui/Card'
+import VeradiaLogo from '../../components/brand/VeradiaLogo'
 
 export default function LoginPage() {
   const navigate = useNavigate()
@@ -41,30 +42,12 @@ export default function LoginPage() {
   }
 
   return (
-    <div className="flex min-h-screen items-center justify-center bg-v-gray-50 px-4">
+    <div className="flex min-h-screen items-center justify-center bg-v-surface px-4">
       <Card className="w-full max-w-md">
         <div className="mb-8 flex flex-col items-center gap-3">
-          <svg viewBox="0 0 24 24" className="h-14 w-14">
-            <polygon
-              points="12,1 22,6.5 22,17.5 12,23 2,17.5 2,6.5"
-              fill="#FF0080"
-            />
-            <text
-              x="12"
-              y="16"
-              textAnchor="middle"
-              fontSize="10"
-              fontWeight="800"
-              fill="#FFFFFF"
-              fontFamily="Montserrat, sans-serif"
-            >
-              VK
-            </text>
-          </svg>
+          <VeradiaLogo variant="full" className="h-12 w-auto" />
           <div className="text-center">
-            <h1 className="font-accent text-xl font-bold text-v-night">
-              Validia
-            </h1>
+            <h1 className="sr-only">Veradia</h1>
             <p className="text-sm text-gray-500">
               Inicia sesión en tu cuenta
             </p>
@@ -76,7 +59,7 @@ export default function LoginPage() {
             id="email"
             type="email"
             label="Correo electrónico"
-            placeholder="admin@validia.co"
+            placeholder="tu@correo.com"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
             autoComplete="email"

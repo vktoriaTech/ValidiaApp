@@ -8,11 +8,11 @@ export default function Breadcrumb({ items }) {
         return (
           <span key={item.label} className="flex items-center gap-2">
             {isLast || !item.href ? (
-              <span className="font-medium text-v-night">{item.label}</span>
+              <span className="font-medium text-v-navy">{item.label}</span>
             ) : (
               <Link
                 to={item.href}
-                className="text-gray-500 transition-colors hover:text-v-magenta"
+                className="text-gray-500 transition-colors hover:text-v-primary"
               >
                 {item.label}
               </Link>

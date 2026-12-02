@@ -3,23 +3,25 @@
 @tailwind utilities;
 
 :root {
-  --v-magenta: #FF0080;
-  --v-magenta-deep: #CC006B;
-  --v-night: #0D0D0D;
+  --v-primary: #BC22EF;
+  --v-primary-deep: #9A14C7;
+  --v-primary-soft: #F4E4FD;
+  --v-navy: #1E1E47;
+  --v-navy-light: #2B2B5E;
   --v-white: #FFFFFF;
-  --v-gray-50: #F9FAFB;
-  --v-border: #E5E7EB;
+  --v-surface: #ECEFF6;
+  --v-border: #DCDFEB;
 }
 
 body {
   margin: 0;
-  font-family: 'Poppins', system-ui, sans-serif;
-  color: var(--v-night);
-  background-color: var(--v-gray-50);
+  font-family: 'Tenon', 'Manrope', system-ui, sans-serif;
+  color: var(--v-navy);
+  background-color: var(--v-surface);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  font-family: 'Montserrat', system-ui, sans-serif;
+  font-family: 'Tenon', 'Manrope', system-ui, sans-serif;
 }

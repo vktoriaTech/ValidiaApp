@@ -111,7 +111,7 @@ export default function DashboardPage() {
             {loading && kpi.value === null ? (
               <Spinner className="mt-3 justify-start" size="h-5 w-5" />
             ) : (
-              <p className="mt-2 text-3xl font-bold text-v-magenta">
+              <p className="mt-2 text-3xl font-bold text-v-primary">
                 {kpi.value?.toLocaleString('es-CO') ?? '—'}
               </p>
             )}

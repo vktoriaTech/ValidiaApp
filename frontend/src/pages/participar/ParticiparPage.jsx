@@ -110,12 +110,12 @@ export default function ParticiparPage() {
   }
 
   return (
-    <div className="min-h-screen bg-[#0D0D0D] px-4 py-8 text-white">
+    <div className="min-h-screen bg-[#1E1E47] px-4 py-8 text-white">
       <div className="mx-auto w-full max-w-md">
         <div className="mb-6 flex items-center gap-3">
           <div className="flex h-10 w-10 items-center justify-center">
             <svg viewBox="0 0 24 24" className="h-10 w-10">
-              <polygon points="12,1 22,6.5 22,17.5 12,23 2,17.5 2,6.5" fill="#FF0080" />
+              <polygon points="12,1 22,6.5 22,17.5 12,23 2,17.5 2,6.5" fill="#BC22EF" />
               <text x="12" y="16" textAnchor="middle" fontSize="9" fontWeight="800" fill="#FFF" fontFamily="sans-serif">VK</text>
             </svg>
           </div>
@@ -146,7 +146,7 @@ export default function ParticiparPage() {
             <p className="mb-6 text-sm text-white/50">Participa con tu factura de compra</p>
 
             {error && (
-              <p className="mb-4 rounded-lg bg-[#FF0080]/15 px-3 py-2 text-sm text-[#FF8DC4]">{error}</p>
+              <p className="mb-4 rounded-lg bg-[#BC22EF]/15 px-3 py-2 text-sm text-[#FF8DC4]">{error}</p>
             )}
 
             {/* Paso 1 — Cédula + aceptación de T&C */}
@@ -165,7 +165,7 @@ export default function ParticiparPage() {
                 )}
                 <label className="flex items-start gap-2 text-sm text-white/80">
                   <input type="checkbox" checked={acceptedTerms} onChange={(e) => setAcceptedTerms(e.target.checked)}
-                    className="mt-0.5 h-4 w-4 accent-[#FF0080]" />
+                    className="mt-0.5 h-4 w-4 accent-[#BC22EF]" />
                   Acepto los términos y condiciones de la actividad.
                 </label>
 
@@ -182,7 +182,7 @@ export default function ParticiparPage() {
                 <input
                   type="file" accept="image/*" capture="environment" multiple
                   onChange={(e) => setFiles(Array.from(e.target.files).slice(0, 2))}
-                  className="block w-full text-sm text-white/70 file:mr-3 file:rounded-lg file:border-0 file:bg-[#FF0080] file:px-4 file:py-2 file:text-sm file:font-medium file:text-white"
+                  className="block w-full text-sm text-white/70 file:mr-3 file:rounded-lg file:border-0 file:bg-[#BC22EF] file:px-4 file:py-2 file:text-sm file:font-medium file:text-white"
                 />
                 {files.length > 0 && (
                   <p className="text-xs text-white/50">{files.length} foto(s) seleccionada(s)</p>
@@ -201,7 +201,7 @@ export default function ParticiparPage() {
               <div className="rounded-xl bg-white/5 p-6 text-center">
                 {result.eligible ? (
                   <>
-                    <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-full bg-[#FF0080]">
+                    <div className="mx-auto mb-3 flex h-14 w-14 items-center justify-center rounded-full bg-[#BC22EF]">
                       <svg className="h-8 w-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
                       </svg>
@@ -249,7 +249,7 @@ export default function ParticiparPage() {
           color: white;
           outline: none;
         }
-        .v-input:focus { border-color: #FF0080; }
+        .v-input:focus { border-color: #BC22EF; }
         .v-input::placeholder { color: rgba(255,255,255,0.35); }
       `}</style>
     </div>
@@ -259,7 +259,7 @@ export default function ParticiparPage() {
 function SubmitButton({ busy, children }) {
   return (
     <button type="submit" disabled={busy}
-      className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#FF0080] px-4 py-3 font-semibold text-white transition-colors hover:bg-[#FF0080]/90 disabled:opacity-60">
+      className="flex w-full items-center justify-center gap-2 rounded-lg bg-[#BC22EF] px-4 py-3 font-semibold text-white transition-colors hover:bg-[#BC22EF]/90 disabled:opacity-60">
       {busy && <Spinner />}
       {children}
     </button>

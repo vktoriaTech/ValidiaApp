@@ -44,14 +44,14 @@ export default function Table({
     <div className="overflow-hidden rounded-xl border border-v-border bg-v-white">
       <div className="overflow-x-auto">
         <table className="min-w-full divide-y divide-v-border">
-          <thead className="bg-v-gray-50">
+          <thead className="bg-v-surface">
             <tr>
               {columns.map((col) => (
                 <th
                   key={col.key}
                   onClick={col.sortable ? () => onSort?.(col.key) : undefined}
                   className={`px-4 py-3 text-left text-xs font-semibold uppercase tracking-wide text-gray-500 ${
-                    col.sortable ? 'cursor-pointer select-none hover:text-v-night' : ''
+                    col.sortable ? 'cursor-pointer select-none hover:text-v-navy' : ''
                   }`}
                 >
                   <span className="inline-flex items-center gap-1">
@@ -82,9 +82,9 @@ export default function Table({
               </tr>
             ) : (
               rows.map((row) => (
-                <tr key={row[keyField]} className="hover:bg-v-gray-50">
+                <tr key={row[keyField]} className="hover:bg-v-surface">
                   {columns.map((col) => (
-                    <td key={col.key} className="px-4 py-3 text-sm text-v-night">
+                    <td key={col.key} className="px-4 py-3 text-sm text-v-navy">
                       {col.render ? col.render(row) : row[col.key]}
                     </td>
                   ))}
@@ -101,7 +101,7 @@ export default function Table({
             type="button"
             disabled={page <= 1}
             onClick={() => onPageChange(page - 1)}
-            className="rounded-lg px-3 py-1.5 text-sm font-medium text-v-night hover:bg-v-gray-50 disabled:opacity-40"
+            className="rounded-lg px-3 py-1.5 text-sm font-medium text-v-navy hover:bg-v-surface disabled:opacity-40"
           >
             Anterior
           </button>
@@ -112,7 +112,7 @@ export default function Table({
             type="button"
             disabled={page >= pages}
             onClick={() => onPageChange(page + 1)}
-            className="rounded-lg px-3 py-1.5 text-sm font-medium text-v-night hover:bg-v-gray-50 disabled:opacity-40"
+            className="rounded-lg px-3 py-1.5 text-sm font-medium text-v-navy hover:bg-v-surface disabled:opacity-40"
           >
             Siguiente
           </button>

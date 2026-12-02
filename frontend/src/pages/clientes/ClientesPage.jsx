@@ -185,7 +185,7 @@ export default function ClientesPage() {
       render: (row) => (
         <Link
           to={`/clientes/${row.id}`}
-          className="font-medium text-v-night hover:text-v-magenta hover:underline"
+          className="font-medium text-v-navy hover:text-v-primary hover:underline"
         >
           {row.name}
         </Link>
@@ -221,7 +221,7 @@ export default function ClientesPage() {
         <div className="flex items-center gap-2">
           <Link
             to={`/clientes/${row.id}`}
-            className="rounded-lg px-3 py-1.5 text-xs font-medium text-v-night hover:bg-v-gray-50"
+            className="rounded-lg px-3 py-1.5 text-xs font-medium text-v-navy hover:bg-v-surface"
           >
             Ver detalle
           </Link>
@@ -311,7 +311,7 @@ export default function ClientesPage() {
           <div className="flex flex-col gap-1.5">
             <label
               htmlFor="cliente-sector"
-              className="text-sm font-medium text-v-night"
+              className="text-sm font-medium text-v-navy"
             >
               Sector <span className="font-normal text-gray-400">(opcional)</span>
             </label>
@@ -319,7 +319,7 @@ export default function ClientesPage() {
               id="cliente-sector"
               value={form.sector_id}
               onChange={(e) => setForm({ ...form, sector_id: e.target.value })}
-              className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-night focus:outline-none focus:ring-2 focus:ring-v-magenta"
+              className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-navy focus:outline-none focus:ring-2 focus:ring-v-primary"
             >
               <option value="">Sin sector asignado</option>
               {sectors.map((sector) => (

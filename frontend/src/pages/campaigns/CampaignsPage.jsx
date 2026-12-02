@@ -725,7 +725,7 @@ export default function CampaignsPage() {
             <Badge color={badge.color} className="!px-1.5 !py-0 !text-[10px]">
               {badge.label}
             </Badge>
-            <p className="mt-1 font-medium text-v-night">{row.name}</p>
+            <p className="mt-1 font-medium text-v-navy">{row.name}</p>
           </div>
         )
       },
@@ -800,7 +800,7 @@ export default function CampaignsPage() {
               target="_blank"
               rel="noopener noreferrer"
               title="Abrir la página de registro de factura de esta actividad"
-              className="inline-flex items-center justify-center rounded-lg border border-v-border p-2 text-v-magenta hover:bg-v-magenta/10"
+              className="inline-flex items-center justify-center rounded-lg border border-v-border p-2 text-v-primary hover:bg-v-primary/10"
             >
               <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13.828 10.172a4 4 0 010 5.656l-3 3a4 4 0 11-5.656-5.656l1.5-1.5M10.172 13.828a4 4 0 010-5.656l3-3a4 4 0 115.656 5.656l-1.5 1.5" />
@@ -834,7 +834,7 @@ export default function CampaignsPage() {
         <div className="flex items-center gap-3">
           {isSuperAdmin &&
             (selectedCliente ? (
-              <span className="inline-flex w-fit items-center gap-2 rounded-full bg-v-gray-50 px-3 py-2 text-sm font-medium text-v-night">
+              <span className="inline-flex w-fit items-center gap-2 rounded-full bg-v-surface px-3 py-2 text-sm font-medium text-v-navy">
                 {selectedCliente.name}
                 <button
                   type="button"
@@ -864,7 +864,7 @@ export default function CampaignsPage() {
                   value={pageClienteQuery}
                   onChange={(e) => setPageClienteQuery(e.target.value)}
                   placeholder="Buscar cliente por nombre..."
-                  className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-night placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-v-magenta"
+                  className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-navy placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-v-primary"
                 />
                 {pageClienteQuery.trim() && (
                   <div className="absolute z-10 mt-1 max-h-56 w-full overflow-y-auto rounded-lg border border-v-border bg-v-white shadow-lg">
@@ -885,7 +885,7 @@ export default function CampaignsPage() {
                             setSelectedCliente({ id: cliente.id, name: cliente.name })
                             setPageClienteQuery('')
                           }}
-                          className="block w-full px-3 py-2 text-left text-sm text-v-night hover:bg-v-gray-50"
+                          className="block w-full px-3 py-2 text-left text-sm text-v-navy hover:bg-v-surface"
                         >
                           {cliente.name}
                         </button>
@@ -931,15 +931,15 @@ export default function CampaignsPage() {
                 <div
                   className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-xs font-semibold ${
                     index <= step
-                      ? 'bg-v-magenta text-v-white'
-                      : 'bg-v-gray-50 text-gray-400'
+                      ? 'bg-v-primary text-v-white'
+                      : 'bg-v-surface text-gray-400'
                   }`}
                 >
                   {index}
                 </div>
                 <span
                   className={`text-xs font-medium ${
-                    index <= step ? 'text-v-night' : 'text-gray-400'
+                    index <= step ? 'text-v-navy' : 'text-gray-400'
                   }`}
                 >
                   {label}
@@ -981,7 +981,7 @@ export default function CampaignsPage() {
           <div className="flex flex-col gap-4">
             {wizardTenantId ? (
               <div className="flex items-center gap-2">
-                <span className="inline-flex items-center gap-2 rounded-full bg-v-gray-50 px-3 py-1.5 text-sm font-medium text-v-night">
+                <span className="inline-flex items-center gap-2 rounded-full bg-v-surface px-3 py-1.5 text-sm font-medium text-v-navy">
                   {wizardTenantName}
                   <button
                     type="button"
@@ -1027,9 +1027,9 @@ export default function CampaignsPage() {
                         key={cliente.id}
                         type="button"
                         onClick={() => selectWizardCliente(cliente)}
-                        className="rounded-lg border border-v-border px-4 py-3 text-left transition-colors hover:border-v-magenta hover:bg-v-gray-50"
+                        className="rounded-lg border border-v-border px-4 py-3 text-left transition-colors hover:border-v-primary hover:bg-v-surface"
                       >
-                        <p className="text-sm font-medium text-v-night">
+                        <p className="text-sm font-medium text-v-navy">
                           {cliente.name}
                         </p>
                         <p className="text-xs text-gray-500">NIT {cliente.nit}</p>
@@ -1054,7 +1054,7 @@ export default function CampaignsPage() {
             <div className="flex flex-col gap-1.5">
               <label
                 htmlFor="campaign-description"
-                className="text-sm font-medium text-v-night"
+                className="text-sm font-medium text-v-navy"
               >
                 Descripción
               </label>
@@ -1065,13 +1065,13 @@ export default function CampaignsPage() {
                 onChange={(e) =>
                   setForm({ ...form, description: e.target.value })
                 }
-                className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-night focus:outline-none focus:ring-2 focus:ring-v-magenta"
+                className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-navy focus:outline-none focus:ring-2 focus:ring-v-primary"
               />
             </div>
             <div className="flex flex-col gap-1.5">
               <label
                 htmlFor="campaign-activity-type"
-                className="text-sm font-medium text-v-night"
+                className="text-sm font-medium text-v-navy"
               >
                 Tipo de actividad
               </label>
@@ -1081,7 +1081,7 @@ export default function CampaignsPage() {
                 onChange={(e) =>
                   setForm({ ...form, activity_type: e.target.value })
                 }
-                className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-night focus:outline-none focus:ring-2 focus:ring-v-magenta"
+                className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-navy focus:outline-none focus:ring-2 focus:ring-v-primary"
               >
                 {Object.entries(ACTIVITY_TYPE_LABELS).map(([value, label]) => (
                   <option key={value} value={value}>
@@ -1093,7 +1093,7 @@ export default function CampaignsPage() {
             <div className="flex flex-col gap-1.5">
               <label
                 htmlFor="campaign-brand"
-                className="text-sm font-medium text-v-night"
+                className="text-sm font-medium text-v-navy"
               >
                 Marca <span className="font-normal text-gray-400">(opcional)</span>
               </label>
@@ -1104,7 +1104,7 @@ export default function CampaignsPage() {
                   id="campaign-brand"
                   value={form.brand_id}
                   onChange={(e) => setForm({ ...form, brand_id: e.target.value })}
-                  className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-night focus:outline-none focus:ring-2 focus:ring-v-magenta"
+                  className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-navy focus:outline-none focus:ring-2 focus:ring-v-primary"
                 >
                   <option value="">Sin marca asignada</option>
                   {wizardBrands.map((brand) => (
@@ -1124,7 +1124,7 @@ export default function CampaignsPage() {
             <div className="flex flex-col gap-1.5">
               <label
                 htmlFor="campaign-objective-type"
-                className="text-sm font-medium text-v-night"
+                className="text-sm font-medium text-v-navy"
               >
                 Objetivo de la actividad <span className="text-gray-400 font-normal">(opcional)</span>
               </label>
@@ -1134,7 +1134,7 @@ export default function CampaignsPage() {
                 onChange={(e) =>
                   setForm({ ...form, objective_type: e.target.value, objective_label: '', objective_value: '' })
                 }
-                className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-night focus:outline-none focus:ring-2 focus:ring-v-magenta"
+                className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-navy focus:outline-none focus:ring-2 focus:ring-v-primary"
               >
                 <option value="">Sin objetivo definido</option>
                 <option value="venta">Venta</option>
@@ -1232,11 +1232,11 @@ export default function CampaignsPage() {
                   {/* Tipo + Cantidad/Valor + botón agregar en última fila */}
                   <div className="grid grid-cols-3 gap-2">
                     <div className="flex flex-col gap-1.5">
-                      <label className="text-sm font-medium text-v-night">Tipo</label>
+                      <label className="text-sm font-medium text-v-navy">Tipo</label>
                       <select
                         value={prize.prize_type}
                         onChange={(e) => updatePrize(index, 'prize_type', e.target.value)}
-                        className="w-full rounded-lg border border-v-border bg-v-white px-3 py-2.5 text-sm text-v-night focus:outline-none focus:ring-2 focus:ring-v-magenta"
+                        className="w-full rounded-lg border border-v-border bg-v-white px-3 py-2.5 text-sm text-v-navy focus:outline-none focus:ring-2 focus:ring-v-primary"
                       >
                         {Object.entries(PRIZE_TYPE_LABELS).map(([value, label]) => (
                           <option key={value} value={value}>{label}</option>
@@ -1270,7 +1270,7 @@ export default function CampaignsPage() {
                         <button
                           type="button"
                           onClick={addPrize}
-                          className="flex w-full items-center justify-center gap-1.5 rounded-lg bg-v-magenta px-3 py-2.5 text-sm font-medium text-white hover:bg-v-magenta/90 transition-colors"
+                          className="flex w-full items-center justify-center gap-1.5 rounded-lg bg-v-primary px-3 py-2.5 text-sm font-medium text-white hover:bg-v-primary/90 transition-colors"
                         >
                           <svg className="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v16m8-8H4" />
@@ -1292,12 +1292,12 @@ export default function CampaignsPage() {
           <div className="flex flex-col gap-4">
             <div className="flex flex-col gap-2">
               <div className="flex items-center justify-between">
-                <label className="text-sm font-medium text-v-night">
+                <label className="text-sm font-medium text-v-navy">
                   Puntos de venta
                 </label>
                 <div className="flex items-center gap-3">
                 {form.pos_ids.length > 0 && (
-                  <span className="text-xs text-v-magenta font-medium">
+                  <span className="text-xs text-v-primary font-medium">
                     {form.pos_ids.length} seleccionado{form.pos_ids.length > 1 ? 's' : ''}
                   </span>
                 )}
@@ -1311,7 +1311,7 @@ export default function CampaignsPage() {
                         pos_ids: allSelected ? [] : activePOS.map((pos) => pos.id),
                       })
                     }}
-                    className="text-xs font-medium text-gray-400 hover:text-v-magenta transition-colors"
+                    className="text-xs font-medium text-gray-400 hover:text-v-primary transition-colors"
                   >
                     {activePOS.every((pos) => form.pos_ids.includes(pos.id))
                       ? 'Deseleccionar todos'
@@ -1330,7 +1330,7 @@ export default function CampaignsPage() {
                     placeholder="Buscar punto de venta..."
                     value={posSearch}
                     onChange={(e) => setPosSearch(e.target.value)}
-                    className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-night placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-v-magenta"
+                    className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-navy placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-v-primary"
                   />
                   <div className="flex max-h-48 flex-col gap-1 overflow-y-auto rounded-lg border border-v-border bg-v-white p-2">
                     {activePOS
@@ -1345,7 +1345,7 @@ export default function CampaignsPage() {
                           <label
                             key={pos.id}
                             className={`flex cursor-pointer items-center gap-3 rounded-md px-3 py-2 text-sm transition-colors ${
-                              selected ? 'bg-v-magenta/10 text-v-night' : 'hover:bg-v-gray-50 text-v-night'
+                              selected ? 'bg-v-primary/10 text-v-navy' : 'hover:bg-v-surface text-v-navy'
                             }`}
                           >
                             <input
@@ -1357,7 +1357,7 @@ export default function CampaignsPage() {
                                   : [...form.pos_ids, pos.id]
                                 setForm({ ...form, pos_ids: ids })
                               }}
-                              className="h-4 w-4 accent-v-magenta"
+                              className="h-4 w-4 accent-v-primary"
                             />
                             <span className="flex-1 truncate">{pos.name}</span>
                             {pos.nit_emisor && (
@@ -1383,7 +1383,7 @@ export default function CampaignsPage() {
             <div className="flex flex-col gap-1.5">
               <label
                 htmlFor="campaign-mechanic"
-                className="text-sm font-medium text-v-night"
+                className="text-sm font-medium text-v-navy"
               >
                 Mecánica
               </label>
@@ -1391,7 +1391,7 @@ export default function CampaignsPage() {
                 id="campaign-mechanic"
                 value={form.mechanic}
                 onChange={(e) => setForm({ ...form, mechanic: e.target.value })}
-                className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-night focus:outline-none focus:ring-2 focus:ring-v-magenta"
+                className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-navy focus:outline-none focus:ring-2 focus:ring-v-primary"
               >
                 <option value="acumulacion">Acumulación de factura</option>
               </select>
@@ -1404,7 +1404,7 @@ export default function CampaignsPage() {
             <div className="flex flex-col gap-1.5">
               <label
                 htmlFor="campaign-closure-type"
-                className="text-sm font-medium text-v-night"
+                className="text-sm font-medium text-v-navy"
               >
                 Tipo de cierre
               </label>
@@ -1412,13 +1412,13 @@ export default function CampaignsPage() {
                 id="campaign-closure-type"
                 value={form.closure_type}
                 onChange={(e) => setForm({ ...form, closure_type: e.target.value })}
-                className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-night focus:outline-none focus:ring-2 focus:ring-v-magenta"
+                className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-navy focus:outline-none focus:ring-2 focus:ring-v-primary"
               >
                 <option value="system">Sistema (automático)</option>
                 <option value="external">Externo / notarial (manual)</option>
               </select>
               <p className="text-xs text-gray-400">
-                Sistema: Validia ejecuta el sorteo automáticamente. Externo: un
+                Sistema: Veradia ejecuta el sorteo automáticamente. Externo: un
                 notario u otra entidad conduce el sorteo y los ganadores se
                 ingresan manualmente.
               </p>
@@ -1454,7 +1454,7 @@ export default function CampaignsPage() {
                   }
                 >
                   {multiplePrizes && (
-                    <span className="text-sm font-medium text-v-night">
+                    <span className="text-sm font-medium text-v-navy">
                       {prize.name} (orden {prize.order})
                     </span>
                   )}
@@ -1489,7 +1489,7 @@ export default function CampaignsPage() {
         {step === 5 && (
           <div className="flex flex-col gap-3">
             <div>
-              <label className="mb-1 block text-sm font-medium text-v-night">
+              <label className="mb-1 block text-sm font-medium text-v-navy">
                 Términos y condiciones
               </label>
               <p className="mb-2 text-xs text-gray-400">
@@ -1504,7 +1504,7 @@ export default function CampaignsPage() {
                   setForm({ ...form, terms_text: e.target.value })
                 }
                 placeholder="Términos y condiciones de la actividad..."
-                className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-night placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-v-magenta"
+                className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-navy placeholder:text-gray-400 focus:outline-none focus:ring-2 focus:ring-v-primary"
               />
             </div>
           </div>
@@ -1514,10 +1514,10 @@ export default function CampaignsPage() {
           <div className="flex flex-col gap-4 text-sm">
             <div>
               <p className="text-xs text-gray-400">Cliente</p>
-              <p className="font-medium text-v-night">{wizardTenantName || '—'}</p>
+              <p className="font-medium text-v-navy">{wizardTenantName || '—'}</p>
             </div>
             <div>
-              <p className="font-medium text-v-night">{form.name || '—'}</p>
+              <p className="font-medium text-v-navy">{form.name || '—'}</p>
               <p className="text-gray-500">
                 {ACTIVITY_TYPE_LABELS[form.activity_type]}
               </p>
@@ -1525,7 +1525,7 @@ export default function CampaignsPage() {
                 <p className="mt-1 text-gray-500">{form.description}</p>
               )}
             </div>
-            <div className="grid grid-cols-2 gap-3 rounded-lg bg-v-gray-50 p-3">
+            <div className="grid grid-cols-2 gap-3 rounded-lg bg-v-surface p-3">
               <div>
                 <p className="text-xs text-gray-400">Fecha inicio</p>
                 <p>{form.starts_at || '—'}</p>
@@ -1597,7 +1597,7 @@ export default function CampaignsPage() {
           <div className="flex flex-col gap-4 text-sm">
             <div className="flex items-center justify-between">
               <div>
-                <p className="text-lg font-semibold text-v-night">
+                <p className="text-lg font-semibold text-v-navy">
                   {detailCampaign.name}
                 </p>
                 <p className="text-gray-500">
@@ -1615,7 +1615,7 @@ export default function CampaignsPage() {
               </Badge>
             </div>
 
-            <div className="grid grid-cols-2 gap-3 rounded-lg bg-v-gray-50 p-3">
+            <div className="grid grid-cols-2 gap-3 rounded-lg bg-v-surface p-3">
               <div>
                 <p className="text-xs text-gray-400">Fecha inicio</p>
                 <p>
@@ -1636,14 +1636,14 @@ export default function CampaignsPage() {
 
             <div>
               <p className="text-xs text-gray-400">Descripción</p>
-              <p className="mt-1 text-v-night">
+              <p className="mt-1 text-v-navy">
                 {detailCampaign.description || '—'}
               </p>
             </div>
 
             <div>
               <p className="text-xs text-gray-400">Mecánica</p>
-              <p className="mt-1 text-v-night">
+              <p className="mt-1 text-v-navy">
                 {detailCampaign.participation_method === 'acumulacion'
                   ? 'Acumulación de factura'
                   : detailCampaign.participation_method || '—'}
@@ -1652,7 +1652,7 @@ export default function CampaignsPage() {
 
             <div>
               <p className="text-xs text-gray-400">Tipo de cierre</p>
-              <p className="mt-1 text-v-night">
+              <p className="mt-1 text-v-navy">
                 {detailCampaign.closure_type === 'system'
                   ? 'Sistema (automático)'
                   : detailCampaign.closure_type === 'external'
@@ -1715,7 +1715,7 @@ export default function CampaignsPage() {
               <div>
                 <p className="text-xs text-gray-400">Link de participación</p>
                 <div className="mt-1 flex items-center gap-2">
-                  <code className="flex-1 truncate rounded bg-v-gray-50 px-2 py-1 text-xs text-v-night">
+                  <code className="flex-1 truncate rounded bg-v-surface px-2 py-1 text-xs text-v-navy">
                     {`${window.location.origin}/participar/${detailCampaign.id}`}
                   </code>
                   <Button type="button" variant="secondary" onClick={copyParticipationLink} className="!px-3 !py-1 text-xs">
@@ -1743,8 +1743,8 @@ export default function CampaignsPage() {
                 <p className="text-xs text-gray-400">Ganadores</p>
                 <ul className="mt-1 space-y-1">
                   {detailWinners.map((w, i) => (
-                    <li key={`${w.participant_id}-${i}`} className="rounded-lg bg-v-magenta/10 px-3 py-2 text-sm">
-                      <span className="font-semibold text-v-magenta">{w.prize}</span> — {w.participant_name || 'Sin nombre'} (CC {w.cedula}), {w.tickets} boleta(s)
+                    <li key={`${w.participant_id}-${i}`} className="rounded-lg bg-v-primary/10 px-3 py-2 text-sm">
+                      <span className="font-semibold text-v-primary">{w.prize}</span> — {w.participant_name || 'Sin nombre'} (CC {w.cedula}), {w.tickets} boleta(s)
                     </li>
                   ))}
                 </ul>

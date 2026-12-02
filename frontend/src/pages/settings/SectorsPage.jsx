@@ -139,7 +139,7 @@ export default function SectorsPage() {
     <div className="flex flex-col gap-6">
       <div className="flex items-center justify-between">
         <div>
-          <h1 className="text-xl font-semibold text-v-night">Sectores</h1>
+          <h1 className="text-xl font-semibold text-v-navy">Sectores</h1>
           <p className="mt-1 text-sm text-gray-500">
             Catálogo global de sectores económicos. Se usa para clasificar clientes.
           </p>
