@@ -60,6 +60,9 @@ git push -u origin feat/sectors-crud-page
 
 ## Brand
 
-- Primary color: magenta `#FF0080` (CSS var: `v-magenta`)
-- Dark: `#0D0D0D` (CSS var: `v-night`)
-- Typography: Poppins (body) + Montserrat (accent/logo)
+- Veradia identity (approved Dec 2026). Tokens live in `frontend/tailwind.config.js`.
+- Primary violet `#BC22EF` (`v-primary`; hover `v-primary-deep`, tint `v-primary-soft`) — actions, active states.
+- Navy `#1E1E47` (`v-navy`) — sidebar, headings, body text.
+- Surface `#ECEFF6` (`v-surface`), borders `v-border`.
+- Logo: always use `<VeradiaLogo variant="full|full-white|symbol" />` (`src/components/brand/`); never redraw it.
+- Typography: brand typeface is Tenon (Adobe Fonts); Manrope is the current stand-in.

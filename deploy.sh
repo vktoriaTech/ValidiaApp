@@ -3,7 +3,7 @@ set -e
 
 SSH_KEY="validia-key-v2.pem"
 EC2_USER="ubuntu"
-EC2_HOST="3.131.93.138"
+EC2_HOST="77.113.174.55"
 VITE_API_URL=https://api.veradia.io
 
 echo "=== Pulling latest code ==="
