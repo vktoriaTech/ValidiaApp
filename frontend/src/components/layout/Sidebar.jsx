@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { NavLink, useNavigate } from 'react-router-dom'
 import { useAuthStore } from '../../store/authStore'
+import VeradiaLogo from '../brand/VeradiaLogo'
 
 const NAV_ITEMS = [
   {
@@ -105,24 +106,16 @@ export default function Sidebar({ collapsed, onToggle }) {
 
   return (
     <aside
-      className={`flex h-full flex-col bg-v-night text-v-white transition-all duration-200 ${
+      className={`flex h-full flex-col bg-v-navy text-v-white transition-all duration-200 ${
         collapsed ? 'w-16' : 'w-64'
       }`}
     >
-      {/* Header: logo + toggle */}
-      <div className={`flex items-center py-6 ${collapsed ? 'justify-center px-0' : 'gap-3 px-6'}`}>
-        <div className="flex h-9 w-9 shrink-0 items-center justify-center">
-          <svg viewBox="0 0 24 24" className="h-9 w-9">
-            <polygon points="12,1 22,6.5 22,17.5 12,23 2,17.5 2,6.5" fill="#FF0080" />
-            <text x="12" y="16" textAnchor="middle" fontSize="10" fontWeight="800" fill="#FFFFFF" fontFamily="Montserrat, sans-serif">
-              VK
-            </text>
-          </svg>
-        </div>
-        {!collapsed && (
-          <span className="font-accent text-lg font-extrabold tracking-wide">
-            VKTORIA
-          </span>
+      {/* Header: logo */}
+      <div className={`flex items-center py-6 ${collapsed ? 'justify-center px-0' : 'px-6'}`}>
+        {collapsed ? (
+          <VeradiaLogo variant="symbol" className="h-7 w-auto" />
+        ) : (
+          <VeradiaLogo variant="full-white" className="h-8 w-auto" />
         )}
       </div>
 
@@ -159,7 +152,7 @@ export default function Sidebar({ collapsed, onToggle }) {
                 collapsed ? 'justify-center px-0' : 'gap-3 px-3'
               } ${
                 isActive
-                  ? 'bg-v-magenta text-v-white'
+                  ? 'bg-v-primary text-v-white'
                   : 'text-white/70 hover:bg-white/5 hover:text-v-white'
               }`
             }
@@ -189,7 +182,7 @@ export default function Sidebar({ collapsed, onToggle }) {
         <button
           onClick={() => setConfirmLogout(true)}
           title="Cerrar sesión"
-          className={`flex items-center gap-2 text-xs text-white/40 hover:text-v-magenta transition-colors ${
+          className={`flex items-center gap-2 text-xs text-white/40 hover:text-v-primary transition-colors ${
             collapsed ? 'mt-1 justify-center' : 'mt-3'
           }`}
         >
@@ -205,20 +198,20 @@ export default function Sidebar({ collapsed, onToggle }) {
       {confirmLogout && (
         <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/50">
           <div className="w-80 rounded-xl bg-white p-6 shadow-xl">
-            <p className="text-sm font-semibold text-v-night">¿Cerrar sesión?</p>
+            <p className="text-sm font-semibold text-v-navy">¿Cerrar sesión?</p>
             <p className="mt-1 text-xs text-gray-500">
               Se cerrará tu sesión actual y serás redirigido al inicio de sesión.
             </p>
             <div className="mt-5 flex justify-end gap-2">
               <button
                 onClick={() => setConfirmLogout(false)}
-                className="rounded-lg border border-gray-200 px-4 py-2 text-xs font-medium text-v-night hover:bg-gray-50 transition-colors"
+                className="rounded-lg border border-gray-200 px-4 py-2 text-xs font-medium text-v-navy hover:bg-gray-50 transition-colors"
               >
                 Cancelar
               </button>
               <button
                 onClick={() => { clearAuth(); navigate('/login') }}
-                className="rounded-lg bg-v-magenta px-4 py-2 text-xs font-medium text-white hover:bg-v-magenta/90 transition-colors"
+                className="rounded-lg bg-v-primary px-4 py-2 text-xs font-medium text-white hover:bg-v-primary/90 transition-colors"
               >
                 Cerrar sesión
               </button>

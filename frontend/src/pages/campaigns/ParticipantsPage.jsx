@@ -93,10 +93,10 @@ export default function ParticipantsPage() {
     <div className="flex flex-col gap-4">
       <div className="flex flex-wrap items-center justify-between gap-3">
         <div>
-          <button onClick={() => navigate(-1)} className="text-sm text-v-magenta hover:underline">
+          <button onClick={() => navigate(-1)} className="text-sm text-v-primary hover:underline">
             ← Volver
           </button>
-          <h1 className="text-xl font-semibold text-v-night">Participantes — {campaignName}</h1>
+          <h1 className="text-xl font-semibold text-v-navy">Participantes — {campaignName}</h1>
           <p className="text-sm text-gray-500">{total} participación(es) registrada(s)</p>
         </div>
         <Button onClick={handleExport} disabled={exporting || total === 0}>
@@ -109,7 +109,7 @@ export default function ParticipantsPage() {
           value={searchInput}
           onChange={(e) => setSearchInput(e.target.value)}
           placeholder="Buscar por cédula, nombre, celular, CUFE o NIT..."
-          className="w-full max-w-md rounded-lg border border-v-border px-3.5 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-v-magenta"
+          className="w-full max-w-md rounded-lg border border-v-border px-3.5 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-v-primary"
         />
         <Button type="submit" variant="secondary">Buscar</Button>
         {search && (
@@ -123,7 +123,7 @@ export default function ParticipantsPage() {
 
       <div className="overflow-x-auto rounded-lg border border-v-border">
         <table className="w-full text-left text-sm">
-          <thead className="bg-v-gray-50 text-xs uppercase tracking-wide text-gray-500">
+          <thead className="bg-v-surface text-xs uppercase tracking-wide text-gray-500">
             <tr>
               <th className="px-3 py-2">Cédula</th>
               <th className="px-3 py-2">Nombre</th>
@@ -147,7 +147,7 @@ export default function ParticipantsPage() {
               <tr><td colSpan={13} className="px-3 py-6 text-center text-gray-400">Sin participantes.</td></tr>
             ) : (
               rows.map((r) => (
-                <tr key={r.id} className="border-t border-v-border hover:bg-v-gray-50">
+                <tr key={r.id} className="border-t border-v-border hover:bg-v-surface">
                   <td className="px-3 py-2">{r.participant_cedula}</td>
                   <td className="px-3 py-2">{r.participant_name || '—'}</td>
                   <td className="px-3 py-2">{r.participant_phone || '—'}</td>

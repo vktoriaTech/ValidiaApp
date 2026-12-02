@@ -1,10 +1,10 @@
 const VARIANTS = {
   primary:
-    'bg-v-magenta text-v-white hover:bg-v-magenta-deep focus-visible:ring-v-magenta',
+    'bg-v-primary text-v-white hover:bg-v-primary-deep focus-visible:ring-v-primary',
   secondary:
-    'bg-v-white text-v-night border border-v-border hover:bg-v-gray-50 focus-visible:ring-v-night',
+    'bg-v-white text-v-navy border border-v-border hover:bg-v-surface focus-visible:ring-v-navy',
   ghost:
-    'bg-transparent text-v-night hover:bg-v-gray-50 focus-visible:ring-v-night',
+    'bg-transparent text-v-navy hover:bg-v-surface focus-visible:ring-v-navy',
 }
 
 export default function Button({

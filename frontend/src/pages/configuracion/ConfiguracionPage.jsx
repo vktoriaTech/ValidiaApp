@@ -213,7 +213,7 @@ function RolesTab() {
           <div className="flex flex-col gap-1.5">
             <label
               htmlFor="role-description"
-              className="text-sm font-medium text-v-night"
+              className="text-sm font-medium text-v-navy"
             >
               Descripción
             </label>
@@ -222,23 +222,23 @@ function RolesTab() {
               rows={3}
               value={form.description}
               onChange={(e) => setForm({ ...form, description: e.target.value })}
-              className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-night focus:outline-none focus:ring-2 focus:ring-v-magenta"
+              className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-navy focus:outline-none focus:ring-2 focus:ring-v-primary"
             />
           </div>
 
           <div className="flex flex-col gap-1.5">
-            <label className="text-sm font-medium text-v-night">Permisos</label>
+            <label className="text-sm font-medium text-v-navy">Permisos</label>
             <div className="grid grid-cols-2 gap-2">
               {AVAILABLE_PERMISSIONS.map((permission) => (
                 <label
                   key={permission.value}
-                  className="flex items-center gap-2 text-sm text-v-night"
+                  className="flex items-center gap-2 text-sm text-v-navy"
                 >
                   <input
                     type="checkbox"
                     checked={form.permissions.includes(permission.value)}
                     onChange={() => togglePermission(permission.value)}
-                    className="h-4 w-4 rounded border-v-border text-v-magenta focus:ring-v-magenta"
+                    className="h-4 w-4 rounded border-v-border text-v-primary focus:ring-v-primary"
                   />
                   {permission.label}
                 </label>
@@ -379,20 +379,20 @@ function CiudadesTab() {
             required
           />
           <div className="flex flex-col gap-1.5">
-            <label htmlFor="city-country" className="text-sm font-medium text-v-night">
+            <label htmlFor="city-country" className="text-sm font-medium text-v-navy">
               País
             </label>
             <select
               id="city-country"
               value={form.country}
               onChange={(e) => setForm({ ...form, country: e.target.value })}
-              className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-night focus:outline-none focus:ring-2 focus:ring-v-magenta"
+              className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-navy focus:outline-none focus:ring-2 focus:ring-v-primary"
             >
               <option value="Colombia">Colombia</option>
             </select>
           </div>
           <div className="flex flex-col gap-1.5">
-            <label htmlFor="city-active" className="text-sm font-medium text-v-night">
+            <label htmlFor="city-active" className="text-sm font-medium text-v-navy">
               Estado
             </label>
             <select
@@ -401,7 +401,7 @@ function CiudadesTab() {
               onChange={(e) =>
                 setForm({ ...form, active: e.target.value === 'true' })
               }
-              className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-night focus:outline-none focus:ring-2 focus:ring-v-magenta"
+              className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-navy focus:outline-none focus:ring-2 focus:ring-v-primary"
             >
               <option value="true">Activa</option>
               <option value="false">Inactiva</option>
@@ -638,8 +638,8 @@ export default function ConfiguracionPage() {
             onClick={() => setActiveTab(tab.key)}
             className={`-mb-px border-b-2 px-4 py-2 text-sm font-medium transition-colors ${
               activeTab === tab.key
-                ? 'border-v-magenta text-v-magenta'
-                : 'border-transparent text-gray-500 hover:text-v-night'
+                ? 'border-v-primary text-v-primary'
+                : 'border-transparent text-gray-500 hover:text-v-navy'
             }`}
           >
             {tab.label}

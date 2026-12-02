@@ -5,7 +5,8 @@ const COLORS = {
   blue: 'bg-blue-100 text-blue-700',
   purple: 'bg-purple-100 text-purple-700',
   yellow: 'bg-yellow-100 text-yellow-700',
-  magenta: 'bg-pink-100 text-v-magenta-deep',
+  violet: 'bg-v-primary-soft text-v-primary-deep',
+  magenta: 'bg-v-primary-soft text-v-primary-deep', // legacy alias
 }
 
 export default function Badge({ children, color = 'gray', className = '' }) {

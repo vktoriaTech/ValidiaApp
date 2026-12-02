@@ -157,7 +157,7 @@ export default function ClienteDetailPage() {
 
       <div className="flex items-center justify-between">
         <div className="flex items-center gap-3">
-          <h2 className="text-lg font-semibold text-v-night">{cliente.name}</h2>
+          <h2 className="text-lg font-semibold text-v-navy">{cliente.name}</h2>
           <Badge color={badge.color}>{badge.label}</Badge>
         </div>
         <Button variant="secondary" onClick={openEditModal}>
@@ -173,8 +173,8 @@ export default function ClienteDetailPage() {
             onClick={() => setActiveTab(tab.key)}
             className={`-mb-px border-b-2 px-4 py-2 text-sm font-medium transition-colors ${
               activeTab === tab.key
-                ? 'border-v-magenta text-v-magenta'
-                : 'border-transparent text-gray-500 hover:text-v-night'
+                ? 'border-v-primary text-v-primary'
+                : 'border-transparent text-gray-500 hover:text-v-navy'
             }`}
           >
             {tab.label}
@@ -189,19 +189,19 @@ export default function ClienteDetailPage() {
               <dt className="text-xs uppercase tracking-wide text-gray-400">
                 Nombre
               </dt>
-              <dd className="mt-1 text-sm text-v-night">{cliente.name}</dd>
+              <dd className="mt-1 text-sm text-v-navy">{cliente.name}</dd>
             </div>
             <div>
               <dt className="text-xs uppercase tracking-wide text-gray-400">
                 NIT
               </dt>
-              <dd className="mt-1 text-sm text-v-night">{cliente.nit}</dd>
+              <dd className="mt-1 text-sm text-v-navy">{cliente.nit}</dd>
             </div>
             <div>
               <dt className="text-xs uppercase tracking-wide text-gray-400">
                 Slug
               </dt>
-              <dd className="mt-1 text-sm text-v-night">{cliente.slug}</dd>
+              <dd className="mt-1 text-sm text-v-navy">{cliente.slug}</dd>
             </div>
             <div>
               <dt className="text-xs uppercase tracking-wide text-gray-400">
@@ -215,7 +215,7 @@ export default function ClienteDetailPage() {
               <dt className="text-xs uppercase tracking-wide text-gray-400">
                 WhatsApp
               </dt>
-              <dd className="mt-1 text-sm text-v-night">
+              <dd className="mt-1 text-sm text-v-navy">
                 {cliente.whatsapp_number || '—'}
               </dd>
             </div>
@@ -223,7 +223,7 @@ export default function ClienteDetailPage() {
               <dt className="text-xs uppercase tracking-wide text-gray-400">
                 Sector
               </dt>
-              <dd className="mt-1 text-sm text-v-night">
+              <dd className="mt-1 text-sm text-v-navy">
                 {sectors.find((s) => s.id === cliente.sector_id)?.name || '—'}
               </dd>
             </div>
@@ -231,7 +231,7 @@ export default function ClienteDetailPage() {
               <dt className="text-xs uppercase tracking-wide text-gray-400">
                 Fecha creación
               </dt>
-              <dd className="mt-1 text-sm text-v-night">
+              <dd className="mt-1 text-sm text-v-navy">
                 {new Date(cliente.created_at).toLocaleDateString('es-CO')}
               </dd>
             </div>
@@ -239,7 +239,7 @@ export default function ClienteDetailPage() {
               <dt className="text-xs uppercase tracking-wide text-gray-400">
                 Última actualización
               </dt>
-              <dd className="mt-1 text-sm text-v-night">
+              <dd className="mt-1 text-sm text-v-navy">
                 {formatDateTime(cliente.updated_at)}
               </dd>
             </div>
@@ -291,7 +291,7 @@ export default function ClienteDetailPage() {
             <div className="flex flex-col gap-1.5">
               <label
                 htmlFor="edit-cliente-sector"
-                className="text-sm font-medium text-v-night"
+                className="text-sm font-medium text-v-navy"
               >
                 Sector
               </label>
@@ -301,7 +301,7 @@ export default function ClienteDetailPage() {
                 onChange={(e) =>
                   setEditForm({ ...editForm, sector_id: e.target.value })
                 }
-                className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-night focus:outline-none focus:ring-2 focus:ring-v-magenta"
+                className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-navy focus:outline-none focus:ring-2 focus:ring-v-primary"
               >
                 <option value="">Sin sector asignado</option>
                 {sectors.map((sector) => (
@@ -315,7 +315,7 @@ export default function ClienteDetailPage() {
             <div className="flex flex-col gap-1.5">
               <label
                 htmlFor="edit-cliente-status"
-                className="text-sm font-medium text-v-night"
+                className="text-sm font-medium text-v-navy"
               >
                 Estado
               </label>
@@ -325,7 +325,7 @@ export default function ClienteDetailPage() {
                 onChange={(e) =>
                   setEditForm({ ...editForm, status: e.target.value })
                 }
-                className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-night focus:outline-none focus:ring-2 focus:ring-v-magenta"
+                className="w-full rounded-lg border border-v-border bg-v-white px-3.5 py-2.5 text-sm text-v-navy focus:outline-none focus:ring-2 focus:ring-v-primary"
               >
                 <option value="active">Activo</option>
                 <option value="inactive">Inactivo</option>
