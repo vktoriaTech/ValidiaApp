@@ -22,8 +22,8 @@ microservicio por nombre: `CUFE_SERVICE_URL=http://cufe-service:8001`.
 
 ## 2. Servidor
 
-- **EC2** `validia-stage` · región **us-east-2** (Ohio) · IP `3.131.93.138` · Ubuntu 24.04.
-- Acceso SSH: `ssh -i validia-key-v2.pem ubuntu@3.131.93.138` (el puerto 22 se abre por "Mi IP" en el Security Group `launch-wizard-2`; la IP cambia según la red, hay que reabrirla).
+- **EC2** `validia-stage` · región **us-east-2** (Ohio) · IP `77.113.174.55` · Ubuntu 24.04.
+- Acceso SSH: `ssh -i validia-key-v2.pem ubuntu@77.113.174.55` (el puerto 22 se abre por "Mi IP" en el Security Group `launch-wizard-2`; la IP cambia según la red, hay que reabrirla).
 - **Swap de 2 GB** agregado (`/swapfile`, en `/etc/fstab`) — el t3.micro (1 GB RAM) se congelaba en los builds sin swap.
 - Security Group: 22 (SSH, Mi IP), 80/443 (HTTP/HTTPS público). El 8000/8001/3000/5433 NO son públicos.
 
